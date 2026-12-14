@@ -82,5 +82,3 @@ mvn spring-boot:run
 | Reports | `GET` | `/report/produkt/verkaufszahlen` | Query `v_produkt_verkaufszahlen` |
 | Reports | `GET` | `/report/mitarbeiter/uebersicht` | Query `v_mitarbeiter_uebersicht` |
 | Reports | `GET` | `/report/mitarbeiter/bestellstatus-uebersicht` | Query `v_mitarbeiter_bestellstatus_uebersicht` |
-
-> **Note:** Authentication endpoints (`/login/*`) perform direct password comparison as specified in the academic assignment for simplicity and are not intended for production use without proper password hashing (e.g., BCrypt/Argon2).
