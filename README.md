@@ -13,7 +13,7 @@ Backend REST API and relational PostgreSQL database for an online shop domain, b
   - `v_produkt_verkaufszahlen`: Units sold, revenue, and order count per product.
   - `v_mitarbeiter_uebersicht`: Managed orders and created products per employee.
   - `v_mitarbeiter_bestellstatus_uebersicht`: Order counts across all 5 statuses for every employee.
-- ** REST API (`JdbcTemplate`):** SQL queries mapped via Spring `JdbcTemplate` (no JPA).
+- **REST API (`JdbcTemplate`):** SQL queries mapped via Spring `JdbcTemplate` (no JPA).
 - **Database Setup:** Reproducible PostgreSQL 17.7 initialization via Docker Compose.
 
 ## Tech Stack
