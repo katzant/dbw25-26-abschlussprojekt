@@ -1,6 +1,6 @@
 # E-Commerce Order Management API & PostgreSQL Analytics
 
-Backend REST API and relational PostgreSQL database for an online shop domain, built with **Java 17**, **Spring Boot (JdbcTemplate)**, and **Docker Compose*.
+Backend REST API and relational PostgreSQL database for an online shop domain, built with **Java 17**, **Spring Boot (JdbcTemplate)**, and **Docker Compose**.
 
 ## Features
 
